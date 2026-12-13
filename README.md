@@ -1,6 +1,6 @@
 # Ashtrace
 
-Read-only Linux residual file forensics. Rust 1.100, edition 2024, GPL-3.0-only.
+Read-only Linux residual file forensics. GPL-3.0-only.
 
 ## Build
 
